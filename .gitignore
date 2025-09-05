@@ -1,0 +1,14 @@
+# Ignore Python cache and notebook checkpoints
+__pycache__/
+*.ipynb_checkpoints/
+
+# Ignore system files
+.DS_Store
+Thumbs.db
+
+# Ignore VS Code settings
+.vscode/
+
+# Ignore temporary or backup files
+*.bak
+*.tmp
